@@ -1,5 +1,5 @@
 4/13/16
-First step was to about object oriented programming in Ian's office hours.
+First step was to learn about object oriented programming in Ian's office hours.
 We then created objects and classes inside blackjacktools.py that deal cards to player and dealer while keeping score.
 
 4/15/16
